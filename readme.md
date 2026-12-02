@@ -140,7 +140,7 @@
 
 - [In-Datacenter Performance Analysis of a Tensor Processing Unit](https://arxiv.org/abs/1704.04760) - Original Google TPU paper describing datacenter inference acceleration.
 - [A Domain-Specific Supercomputer for Training Deep Neural Networks](https://dl.acm.org/doi/10.1145/3360307) - Google TPU v3 system paper covering large-scale training infrastructure.
-- [Cerebras CS-2 and Weight Streaming](https://arxiv.org/abs/2308.03029) - Wafer-scale architecture and execution model for neural network training.
+- [Cerebras Architecture Deep Dive](https://ieeexplore.ieee.org/document/10123162) - Wafer-scale architecture and execution model for neural network training.
 - [Roofline Model](https://dl.acm.org/doi/10.1145/1498765.1498785) - Visual performance model for reasoning about compute and memory bottlenecks.
 - [FlashAttention](https://arxiv.org/abs/2205.14135) - IO-aware attention algorithm for faster and more memory-efficient transformers.
 - [FlashAttention-2](https://arxiv.org/abs/2307.08691) - Improved attention parallelism and work partitioning for GPUs.
@@ -148,7 +148,7 @@
 - [Triton Paper](https://dl.acm.org/doi/10.1145/3315508.3329973) - Intermediate language and compiler for tiled neural network computations.
 - [MLIR Paper](https://ieeexplore.ieee.org/document/9370308) - Compiler infrastructure for domain-specific computation.
 - [Stream-K](https://arxiv.org/abs/2301.03598) - Work-centric parallel decomposition for dense matrix multiplication.
-- [Efficiently Scaling Transformer Inference](https://arxiv.org/abs/2211.05100) - Analysis of inference scaling and hardware utilization for transformer models.
+- [Efficiently Scaling Transformer Inference](https://arxiv.org/abs/2211.05102) - Analysis of inference scaling and hardware utilization for transformer models.
 - [LLM.int8()](https://arxiv.org/abs/2208.07339) - 8-bit matrix multiplication method for large language model inference.
 
 ## Books and Courses
