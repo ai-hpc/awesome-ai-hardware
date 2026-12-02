@@ -60,11 +60,10 @@
 
 - [Furiosa AI](https://furiosa.ai/) - Tensor contraction processor architecture for transformer inference, with a published microarchitecture and open compiler stack.
 - [Rebellions](https://rebellions.ai/) - ATOM and REBEL AI accelerators targeting datacenter inference with a programmable software stack.
-- [Lightmatter](https://lightmatter.com/) - Photonic compute and chip-to-chip interconnect platform for large-scale neural network workloads.
-- [d-Matrix](https://www.d-matrix.ai/product/) - Microsoft-backed company shipping the Corsair digital in-memory compute accelerator for low-latency generative AI inference.
+- [Lightmatter](https://lightmatter.com/) - Photonic interconnect chips and light engines for scaling AI supercomputers.
+- [d-Matrix Corsair](https://www.d-matrix.ai/product/) - Digital in-memory compute accelerator for low-latency generative AI inference.
 - [MatX](https://matx.com/) - Custom silicon for large language model training, designed around a bare-metal kernel programming model.
-- [Lemurian Labs](https://www.lemurianlabs.com/) - Spatial processor architecture co-designed with a software-defined hardware compiler stack.
-- [Tensordyne Napier](https://www.tensordyne.ai/silicon-and-math) - 3nm inference chip using a proprietary logarithmic math architecture in place of floating-point multiply; vendor-stated performance claims vs. Blackwell are pending independent benchmarks.
+- [Tensordyne Napier](https://www.tensordyne.ai/silicon-and-math) - Inference chip that replaces multiplication with logarithmic arithmetic in 3 nm silicon, currently in a beta program.
 
 ## Compilers and Runtimes
 
