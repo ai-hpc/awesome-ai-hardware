@@ -34,10 +34,10 @@
 - [NVIDIA Jetson](https://developer.nvidia.com/embedded-computing) - Edge AI modules for robotics, vision systems, industrial automation, and local inference.
 - [Qualcomm AI Engine Direct SDK](https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk) - Low-level access to Qualcomm Hexagon, CPU, and GPU inference paths.
 - [Hailo-8](https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/) - M.2 and mini-PCIe accelerator family for low-power computer vision inference.
-- [Google Coral](https://coral.ai/products/) - Edge TPU modules and boards for quantized TensorFlow Lite workloads.
+- [Google Coral](https://developers.google.com/coral) - Edge AI platform built around an open-source RISC-V NPU architecture and MLIR-based compiler toolchains.
 - [Luxonis OAK-D](https://shop.luxonis.com/products/oak-d) - Depth camera with on-device neural inference through the DepthAI stack.
 - [Kneron KL720](https://www.kneron.com/en/page/soc/) - Low-power neural processing unit for USB modules and embedded vision products.
-- [Raspberry Pi AI Kit](https://www.raspberrypi.com/products/ai-kit/) - Raspberry Pi 5 M.2 accelerator kit built around the Hailo inference processor.
+- [Raspberry Pi AI HAT+](https://www.raspberrypi.com/products/ai-hat/) - Raspberry Pi 5 add-on board with an integrated Hailo-8 or Hailo-8L accelerator for camera and vision inference.
 - [AMD Versal AI Edge](https://www.amd.com/en/products/adaptive-socs-and-fpgas/versal/ai-edge-series.html) - Adaptive SoC family combining programmable logic, CPU cores, and AI Engines.
 - [STMicroelectronics STM32N6](https://www.st.com/en/microcontrollers-microprocessors/stm32n6-series.html) - Microcontroller series with an integrated neural acceleration block for edge AI.
 - [Espressif ESP32-P4](https://www.espressif.com/en/products/socs/esp32-p4) - Application processor for vision, display, and AI-enabled embedded products.
@@ -86,7 +86,7 @@
 - [MLPerf](https://mlcommons.org/benchmarks/) - Industry-standard benchmark suites for training, inference, storage, and edge ML systems.
 - [AI-Benchmark](https://ai-benchmark.com/) - Deep-learning benchmark suite for mobile, desktop, and accelerator comparisons.
 - [Geekbench AI](https://browser.geekbench.com/ai-benchmarks) - Cross-platform inference score browser with CPU, GPU, and NPU results.
-- [LLMPerf](https://github.com/ray-project/llmperf) - Benchmark harness for large language model serving throughput and latency.
+- [GuideLLM](https://github.com/vllm-project/guidellm) - Benchmark harness for large language model serving latency and throughput under realistic traffic patterns.
 - [NVIDIA Nsight Systems](https://developer.nvidia.com/nsight-systems) - System-wide performance analysis tool for CPU, GPU, and operating-system timelines.
 - [NVIDIA Nsight Compute](https://developer.nvidia.com/nsight-compute) - Interactive CUDA kernel profiler for occupancy, memory, and instruction analysis.
 - [PyTorch Profiler](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html) - Built-in profiler for PyTorch model execution and operator-level timing.
@@ -100,7 +100,6 @@
 - [Isaac ROS Common](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common) - Docker and build infrastructure for NVIDIA Isaac ROS acceleration packages.
 - [Hailo Model Zoo](https://github.com/hailo-ai/hailo_model_zoo) - Pretrained models, compilation scripts, and deployment flows for Hailo accelerators.
 - [Hailo Raspberry Pi 5 Examples](https://github.com/hailo-ai/hailo-rpi5-examples) - Reference pipelines for Raspberry Pi 5 systems using Hailo AI modules.
-- [Edge TPU](https://github.com/google-coral/edgetpu) - Userspace runtime, tests, and examples for Google Coral Edge TPU devices.
 - [RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo) - Deployment examples and model zoo for Rockchip NPU boards.
 - [Texas Instruments TIDL Tools](https://github.com/TexasInstruments/edgeai-tidl-tools) - Model conversion and deployment tools for TI deep-learning accelerators.
 - [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks) - Practical notebooks for model conversion, optimization, and inference on Intel hardware.
@@ -124,8 +123,6 @@
 
 - [ncnn](https://github.com/Tencent/ncnn) - Mobile neural network inference framework optimized for Arm CPUs and Vulkan GPUs.
 - [MNN](https://github.com/alibaba/MNN) - Lightweight mobile inference engine used in Alibaba production applications.
-- [Tencent TNN](https://github.com/Tencent/TNN) - Cross-platform inference framework for Android, iOS, and embedded deployments.
-- [Xiaomi MACE](https://github.com/XiaoMi/mace) - Mobile AI compute engine for heterogeneous CPU, GPU, DSP, and NPU execution.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Portable C and C++ inference engine for quantized language models.
 - [MLX](https://github.com/ml-explore/mlx) - Array framework for Apple silicon with unified-memory model execution.
 - [Core ML Tools](https://github.com/apple/coremltools) - Conversion and compression tools for packaging models into Core ML format.
