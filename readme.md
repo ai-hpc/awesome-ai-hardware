@@ -97,6 +97,7 @@
 - [Jetson Inference](https://github.com/dusty-nv/jetson-inference) - End-to-end classification, detection, pose, and segmentation examples for Jetson modules.
 - [DeepStream Python Apps](https://github.com/NVIDIA-AI-IOT/deepstream_python_apps) - Python bindings and examples for multi-camera DeepStream pipelines.
 - [Isaac ROS Common](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common) - Docker and build infrastructure for NVIDIA Isaac ROS acceleration packages.
+- [Torch](https://github.com/skipauthenticate/torch) - LLM inference engine for the Jetson AGX Orin: Qwen4-35B-A3B with its full 262K context, exact speculative decoding, and an OpenAI-compatible API.
 - [Hailo Model Zoo](https://github.com/hailo-ai/hailo_model_zoo) - Pretrained models, compilation scripts, and deployment flows for Hailo accelerators.
 - [Hailo Raspberry Pi 5 Examples](https://github.com/hailo-ai/hailo-rpi5-examples) - Reference pipelines for Raspberry Pi 5 systems using Hailo AI modules.
 - [RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo) - Deployment examples and model zoo for Rockchip NPU boards.
