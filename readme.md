@@ -90,6 +90,7 @@
 - [NVIDIA Nsight Compute](https://developer.nvidia.com/nsight-compute) - Interactive CUDA kernel profiler for occupancy, memory, and instruction analysis.
 - [PyTorch Profiler](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html) - Built-in profiler for PyTorch model execution and operator-level timing.
 - [Perfetto](https://perfetto.dev/) - Production-grade tracing and profiling platform for systems performance analysis.
+- [risc5-ternary-slm-codesign](https://github.com/satvikjoshi139-lab/risc5-ternary-slm-codesign) - Cycle-accurate RISC5/RV32IM/ECP5/Tesla T4 hardware-software co-design study of MatMul-free ternary {-1,0,+1} SLM projections (DOI: 10.5281/zenodo.25727249).
 
 ## Open-Source Deployment Projects
 
